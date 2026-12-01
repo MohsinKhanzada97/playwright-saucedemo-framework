@@ -2,7 +2,7 @@
 
 A test automation framework built with **Playwright (JavaScript)** and the **Page Object Model (POM)**, run against the public practice site [Sauce Demo](https://www.saucedemo.com).
 
-> Built with Claude's help. I reviewed and ran every test myself.
+> Built with Claude's help. I ran the tests myself.
 
 ## What it covers
 | Area | Examples |
